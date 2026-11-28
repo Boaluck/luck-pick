@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-28",
-  "updatedAt": "2026-11-28T08:18:14+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261128",
+  "date": "2026-11-29",
+  "updatedAt": "2026-11-29T07:04:13+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261129",
   "status": "ok",
   "races": [
     {
@@ -18,6 +18,11 @@
       "stadiumCode": "03",
       "stadiumName": "江戸川",
       "raceTitle": "第５０回デイリースポーツ杯・フィールズカップ"
+    },
+    {
+      "stadiumCode": "05",
+      "stadiumName": "多摩川",
+      "raceTitle": "ＢＯＡＴＢｏｙＣＵＰ"
     },
     {
       "stadiumCode": "06",
@@ -58,6 +63,11 @@
       "stadiumCode": "18",
       "stadiumName": "徳山",
       "raceTitle": "新周南新聞社杯争奪戦"
+    },
+    {
+      "stadiumCode": "19",
+      "stadiumName": "下関",
+      "raceTitle": "ＭＮＢＲ下関８ｔｈ ニッカン・コム杯準優進出バトル"
     },
     {
       "stadiumCode": "20",
