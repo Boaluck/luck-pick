@@ -1,18 +1,13 @@
 {
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-30T07:04:56+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261130",
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T14:37:47+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261201",
   "status": "ok",
   "races": [
     {
       "stadiumCode": "01",
       "stadiumName": "桐生",
       "raceTitle": "にっぽん未来プロジェクト競走ｉｎ桐生"
-    },
-    {
-      "stadiumCode": "02",
-      "stadiumName": "戸田",
-      "raceTitle": "にっぽん未来プロジェクト競走ｉｎ戸田"
     },
     {
       "stadiumCode": "03",
@@ -35,6 +30,16 @@
       "raceTitle": "マクール杯争奪 男女ハーフバトル"
     },
     {
+      "stadiumCode": "11",
+      "stadiumName": "びわこ",
+      "raceTitle": "オールレディース ビーナスちゃんカップ"
+    },
+    {
+      "stadiumCode": "12",
+      "stadiumName": "住之江",
+      "raceTitle": "ＢＴＳりんくう開設１４周年記念競走"
+    },
+    {
       "stadiumCode": "13",
       "stadiumName": "尼崎",
       "raceTitle": "サッポロビールカップ"
@@ -45,24 +50,19 @@
       "raceTitle": "ＲＶパークで快適 あらたえの湯なるみ丸杯競走"
     },
     {
-      "stadiumCode": "15",
-      "stadiumName": "丸亀",
-      "raceTitle": "にっぽん未来プロジェクト競走ｉｎまるがめ"
-    },
-    {
       "stadiumCode": "19",
       "stadiumName": "下関",
       "raceTitle": "ＭＮＢＲ下関８ｔｈ ニッカン・コム杯準優進出バトル"
     },
     {
-      "stadiumCode": "23",
-      "stadiumName": "唐津",
-      "raceTitle": "ニッカン・コム杯"
+      "stadiumCode": "20",
+      "stadiumName": "若松",
+      "raceTitle": "若松夜王Ｓ２戦海属王決定戦ソフトバンクホークス杯"
     },
     {
-      "stadiumCode": "24",
-      "stadiumName": "大村",
-      "raceTitle": "ＡＵＴＵＭＮ ＣＵＰ"
+      "stadiumCode": "21",
+      "stadiumName": "芦屋",
+      "raceTitle": "ＢＴＳ金峰開設２２周年記念"
     }
   ]
 }
