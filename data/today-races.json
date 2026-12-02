@@ -1,18 +1,13 @@
 {
-  "date": "2026-12-01",
-  "updatedAt": "2026-12-01T14:37:47+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261201",
+  "date": "2026-12-02",
+  "updatedAt": "2026-12-02T21:59:22+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261202",
   "status": "ok",
   "races": [
     {
       "stadiumCode": "01",
       "stadiumName": "桐生",
       "raceTitle": "にっぽん未来プロジェクト競走ｉｎ桐生"
-    },
-    {
-      "stadiumCode": "03",
-      "stadiumName": "江戸川",
-      "raceTitle": "第５０回デイリースポーツ杯・フィールズカップ"
     },
     {
       "stadiumCode": "05",
@@ -48,6 +43,11 @@
       "stadiumCode": "14",
       "stadiumName": "鳴門",
       "raceTitle": "ＲＶパークで快適 あらたえの湯なるみ丸杯競走"
+    },
+    {
+      "stadiumCode": "17",
+      "stadiumName": "宮島",
+      "raceTitle": "トータリゼータエンジニアリング杯ＢＴＳ呉開設記念"
     },
     {
       "stadiumCode": "19",
