@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-02",
-  "updatedAt": "2026-12-02T21:59:22+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261202",
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-04T02:06:55+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261204",
   "status": "ok",
   "races": [
     {
-      "stadiumCode": "01",
-      "stadiumName": "桐生",
-      "raceTitle": "にっぽん未来プロジェクト競走ｉｎ桐生"
+      "stadiumCode": "02",
+      "stadiumName": "戸田",
+      "raceTitle": "ステラアートカップ"
     },
     {
       "stadiumCode": "05",
@@ -15,14 +15,9 @@
       "raceTitle": "ＢＯＡＴＢｏｙＣＵＰ"
     },
     {
-      "stadiumCode": "06",
-      "stadiumName": "浜名湖",
-      "raceTitle": "Ｍｏｏｏｖｉ浜名湖７周年記念三ケ日みかん杯"
-    },
-    {
-      "stadiumCode": "07",
-      "stadiumName": "蒲郡",
-      "raceTitle": "マクール杯争奪 男女ハーフバトル"
+      "stadiumCode": "08",
+      "stadiumName": "常滑",
+      "raceTitle": "ＢＴＳ栄開設１１周年マンスリーＢＯＡＴＲＡＣＥ杯"
     },
     {
       "stadiumCode": "11",
@@ -35,19 +30,14 @@
       "raceTitle": "ＢＴＳりんくう開設１４周年記念競走"
     },
     {
-      "stadiumCode": "13",
-      "stadiumName": "尼崎",
-      "raceTitle": "サッポロビールカップ"
-    },
-    {
-      "stadiumCode": "14",
-      "stadiumName": "鳴門",
-      "raceTitle": "ＲＶパークで快適 あらたえの湯なるみ丸杯競走"
-    },
-    {
       "stadiumCode": "17",
       "stadiumName": "宮島",
       "raceTitle": "トータリゼータエンジニアリング杯ＢＴＳ呉開設記念"
+    },
+    {
+      "stadiumCode": "18",
+      "stadiumName": "徳山",
+      "raceTitle": "徳山クラウン争奪戦開設７３周年記念競走"
     },
     {
       "stadiumCode": "19",
@@ -63,6 +53,21 @@
       "stadiumCode": "21",
       "stadiumName": "芦屋",
       "raceTitle": "ＢＴＳ金峰開設２２周年記念"
+    },
+    {
+      "stadiumCode": "22",
+      "stadiumName": "福岡",
+      "raceTitle": "福岡Ｊ・アンクラス杯"
+    },
+    {
+      "stadiumCode": "23",
+      "stadiumName": "唐津",
+      "raceTitle": "第１１回楽天銀行賞"
+    },
+    {
+      "stadiumCode": "24",
+      "stadiumName": "大村",
+      "raceTitle": "ＰａｙＰａｙ銀行杯"
     }
   ]
 }
