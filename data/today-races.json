@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-04T02:06:55+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261204",
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T07:24:22+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261205",
   "status": "ok",
   "races": [
     {
@@ -10,9 +10,9 @@
       "raceTitle": "ステラアートカップ"
     },
     {
-      "stadiumCode": "05",
-      "stadiumName": "多摩川",
-      "raceTitle": "ＢＯＡＴＢｏｙＣＵＰ"
+      "stadiumCode": "03",
+      "stadiumName": "江戸川",
+      "raceTitle": "にっぽん未来プロジェクト競走ｉｎ江戸川"
     },
     {
       "stadiumCode": "08",
@@ -28,6 +28,11 @@
       "stadiumCode": "12",
       "stadiumName": "住之江",
       "raceTitle": "ＢＴＳりんくう開設１４周年記念競走"
+    },
+    {
+      "stadiumCode": "15",
+      "stadiumName": "丸亀",
+      "raceTitle": "トランスワードトロフィー２０２６"
     },
     {
       "stadiumCode": "17",
