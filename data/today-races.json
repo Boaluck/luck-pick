@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
-  "updatedAt": "2026-12-05T07:24:22+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261205",
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T07:13:42+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261206",
   "status": "ok",
   "races": [
     {
@@ -15,9 +15,19 @@
       "raceTitle": "にっぽん未来プロジェクト競走ｉｎ江戸川"
     },
     {
+      "stadiumCode": "07",
+      "stadiumName": "蒲郡",
+      "raceTitle": "オールジャパン竹島特別 開設７１周年記念競走"
+    },
+    {
       "stadiumCode": "08",
       "stadiumName": "常滑",
       "raceTitle": "ＢＴＳ栄開設１１周年マンスリーＢＯＡＴＲＡＣＥ杯"
+    },
+    {
+      "stadiumCode": "10",
+      "stadiumName": "三国",
+      "raceTitle": "福井新聞社杯第３０回三国ボートレース大賞"
     },
     {
       "stadiumCode": "11",
@@ -25,9 +35,9 @@
       "raceTitle": "オールレディース ビーナスちゃんカップ"
     },
     {
-      "stadiumCode": "12",
-      "stadiumName": "住之江",
-      "raceTitle": "ＢＴＳりんくう開設１４周年記念競走"
+      "stadiumCode": "14",
+      "stadiumName": "鳴門",
+      "raceTitle": "第１１回阿波金剛ＩＴソリューションカップ競走"
     },
     {
       "stadiumCode": "15",
@@ -43,21 +53,6 @@
       "stadiumCode": "18",
       "stadiumName": "徳山",
       "raceTitle": "徳山クラウン争奪戦開設７３周年記念競走"
-    },
-    {
-      "stadiumCode": "19",
-      "stadiumName": "下関",
-      "raceTitle": "ＭＮＢＲ下関８ｔｈ ニッカン・コム杯準優進出バトル"
-    },
-    {
-      "stadiumCode": "20",
-      "stadiumName": "若松",
-      "raceTitle": "若松夜王Ｓ２戦海属王決定戦ソフトバンクホークス杯"
-    },
-    {
-      "stadiumCode": "21",
-      "stadiumName": "芦屋",
-      "raceTitle": "ＢＴＳ金峰開設２２周年記念"
     },
     {
       "stadiumCode": "22",
