@@ -1,14 +1,9 @@
 {
-  "date": "2026-12-06",
-  "updatedAt": "2026-12-06T07:13:42+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261206",
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T07:17:49+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261207",
   "status": "ok",
   "races": [
-    {
-      "stadiumCode": "02",
-      "stadiumName": "戸田",
-      "raceTitle": "ステラアートカップ"
-    },
     {
       "stadiumCode": "03",
       "stadiumName": "江戸川",
@@ -58,11 +53,6 @@
       "stadiumCode": "22",
       "stadiumName": "福岡",
       "raceTitle": "福岡Ｊ・アンクラス杯"
-    },
-    {
-      "stadiumCode": "23",
-      "stadiumName": "唐津",
-      "raceTitle": "第１１回楽天銀行賞"
     },
     {
       "stadiumCode": "24",
