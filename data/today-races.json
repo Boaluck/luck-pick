@@ -1,13 +1,18 @@
 {
-  "date": "2026-12-07",
-  "updatedAt": "2026-12-07T07:17:49+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261207",
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T13:08:54+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261208",
   "status": "ok",
   "races": [
     {
       "stadiumCode": "03",
       "stadiumName": "江戸川",
       "raceTitle": "にっぽん未来プロジェクト競走ｉｎ江戸川"
+    },
+    {
+      "stadiumCode": "05",
+      "stadiumName": "多摩川",
+      "raceTitle": "誰が勝っても多摩川初優勝第６２回デイリースポーツ賞"
     },
     {
       "stadiumCode": "07",
@@ -25,9 +30,9 @@
       "raceTitle": "福井新聞社杯第３０回三国ボートレース大賞"
     },
     {
-      "stadiumCode": "11",
-      "stadiumName": "びわこ",
-      "raceTitle": "オールレディース ビーナスちゃんカップ"
+      "stadiumCode": "13",
+      "stadiumName": "尼崎",
+      "raceTitle": "ヴィーナスシリーズ第１９戦 尼崎プリンセスカップ"
     },
     {
       "stadiumCode": "14",
@@ -40,24 +45,19 @@
       "raceTitle": "トランスワードトロフィー２０２６"
     },
     {
-      "stadiumCode": "17",
-      "stadiumName": "宮島",
-      "raceTitle": "トータリゼータエンジニアリング杯ＢＴＳ呉開設記念"
-    },
-    {
       "stadiumCode": "18",
       "stadiumName": "徳山",
       "raceTitle": "徳山クラウン争奪戦開設７３周年記念競走"
     },
     {
+      "stadiumCode": "19",
+      "stadiumName": "下関",
+      "raceTitle": "サンケイスポーツ杯"
+    },
+    {
       "stadiumCode": "22",
       "stadiumName": "福岡",
       "raceTitle": "福岡Ｊ・アンクラス杯"
-    },
-    {
-      "stadiumCode": "24",
-      "stadiumName": "大村",
-      "raceTitle": "ＰａｙＰａｙ銀行杯"
     }
   ]
 }
