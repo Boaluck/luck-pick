@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-08",
-  "updatedAt": "2026-12-08T13:08:54+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261208",
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T10:13:00+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261209",
   "status": "ok",
   "races": [
     {
-      "stadiumCode": "03",
-      "stadiumName": "江戸川",
-      "raceTitle": "にっぽん未来プロジェクト競走ｉｎ江戸川"
+      "stadiumCode": "02",
+      "stadiumName": "戸田",
+      "raceTitle": "スカパー！・ＪＬＣ杯戸田ルーキーシリーズ第２４戦"
     },
     {
       "stadiumCode": "05",
@@ -43,11 +43,6 @@
       "stadiumCode": "15",
       "stadiumName": "丸亀",
       "raceTitle": "トランスワードトロフィー２０２６"
-    },
-    {
-      "stadiumCode": "18",
-      "stadiumName": "徳山",
-      "raceTitle": "徳山クラウン争奪戦開設７３周年記念競走"
     },
     {
       "stadiumCode": "19",
