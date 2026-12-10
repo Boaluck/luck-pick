@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
-  "updatedAt": "2026-12-09T10:13:00+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261209",
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T14:35:05+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261210",
   "status": "ok",
   "races": [
     {
@@ -20,9 +20,9 @@
       "raceTitle": "オールジャパン竹島特別 開設７１周年記念競走"
     },
     {
-      "stadiumCode": "08",
-      "stadiumName": "常滑",
-      "raceTitle": "ＢＴＳ栄開設１１周年マンスリーＢＯＡＴＲＡＣＥ杯"
+      "stadiumCode": "09",
+      "stadiumName": "津",
+      "raceTitle": "中日スポーツ高虎杯争奪戦"
     },
     {
       "stadiumCode": "10",
@@ -35,14 +35,14 @@
       "raceTitle": "ヴィーナスシリーズ第１９戦 尼崎プリンセスカップ"
     },
     {
-      "stadiumCode": "14",
-      "stadiumName": "鳴門",
-      "raceTitle": "第１１回阿波金剛ＩＴソリューションカップ競走"
+      "stadiumCode": "16",
+      "stadiumName": "児島",
+      "raceTitle": "日本トーター杯"
     },
     {
-      "stadiumCode": "15",
-      "stadiumName": "丸亀",
-      "raceTitle": "トランスワードトロフィー２０２６"
+      "stadiumCode": "17",
+      "stadiumName": "宮島",
+      "raceTitle": "第１７回サクラオＢ＆Ｄ杯"
     },
     {
       "stadiumCode": "19",
@@ -50,9 +50,19 @@
       "raceTitle": "サンケイスポーツ杯"
     },
     {
-      "stadiumCode": "22",
-      "stadiumName": "福岡",
-      "raceTitle": "福岡Ｊ・アンクラス杯"
+      "stadiumCode": "20",
+      "stadiumName": "若松",
+      "raceTitle": "『Ｆａｔｅ／ｓｔｒａｎｇｅ Ｆａｋｅ』カップ"
+    },
+    {
+      "stadiumCode": "21",
+      "stadiumName": "芦屋",
+      "raceTitle": "ＢＴＳ日向開設１６周年記念"
+    },
+    {
+      "stadiumCode": "23",
+      "stadiumName": "唐津",
+      "raceTitle": "さとふる杯"
     }
   ]
 }
