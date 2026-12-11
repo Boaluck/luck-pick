@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
-  "updatedAt": "2026-12-10T14:35:05+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261210",
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T16:30:39+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261211",
   "status": "ok",
   "races": [
     {
@@ -28,6 +28,11 @@
       "stadiumCode": "10",
       "stadiumName": "三国",
       "raceTitle": "福井新聞社杯第３０回三国ボートレース大賞"
+    },
+    {
+      "stadiumCode": "11",
+      "stadiumName": "びわこ",
+      "raceTitle": "日刊スポーツ杯ニッカン・コム杯争奪第４１回荒法師賞"
     },
     {
       "stadiumCode": "13",
