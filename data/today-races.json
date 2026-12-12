@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-11",
-  "updatedAt": "2026-12-11T16:30:39+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261211",
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T16:31:47+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261212",
   "status": "ok",
   "races": [
     {
@@ -15,9 +15,9 @@
       "raceTitle": "誰が勝っても多摩川初優勝第６２回デイリースポーツ賞"
     },
     {
-      "stadiumCode": "07",
-      "stadiumName": "蒲郡",
-      "raceTitle": "オールジャパン竹島特別 開設７１周年記念競走"
+      "stadiumCode": "06",
+      "stadiumName": "浜名湖",
+      "raceTitle": "ＢＯＡＴＲＡＣＥ振興会会長賞"
     },
     {
       "stadiumCode": "09",
@@ -25,14 +25,14 @@
       "raceTitle": "中日スポーツ高虎杯争奪戦"
     },
     {
-      "stadiumCode": "10",
-      "stadiumName": "三国",
-      "raceTitle": "福井新聞社杯第３０回三国ボートレース大賞"
-    },
-    {
       "stadiumCode": "11",
       "stadiumName": "びわこ",
       "raceTitle": "日刊スポーツ杯ニッカン・コム杯争奪第４１回荒法師賞"
+    },
+    {
+      "stadiumCode": "12",
+      "stadiumName": "住之江",
+      "raceTitle": "スポニチ杯争奪第６０回住之江選手権競走"
     },
     {
       "stadiumCode": "13",
@@ -48,6 +48,11 @@
       "stadiumCode": "17",
       "stadiumName": "宮島",
       "raceTitle": "第１７回サクラオＢ＆Ｄ杯"
+    },
+    {
+      "stadiumCode": "18",
+      "stadiumName": "徳山",
+      "raceTitle": "にっぽん未来プロジェクト競走ｉｎ徳山"
     },
     {
       "stadiumCode": "19",
