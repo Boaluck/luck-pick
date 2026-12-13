@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
-  "updatedAt": "2026-12-12T16:31:47+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261212",
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-13T14:52:50+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261213",
   "status": "ok",
   "races": [
     {
@@ -10,14 +10,19 @@
       "raceTitle": "スカパー！・ＪＬＣ杯戸田ルーキーシリーズ第２４戦"
     },
     {
-      "stadiumCode": "05",
-      "stadiumName": "多摩川",
-      "raceTitle": "誰が勝っても多摩川初優勝第６２回デイリースポーツ賞"
+      "stadiumCode": "03",
+      "stadiumName": "江戸川",
+      "raceTitle": "第２回江戸の祭典"
     },
     {
       "stadiumCode": "06",
       "stadiumName": "浜名湖",
       "raceTitle": "ＢＯＡＴＲＡＣＥ振興会会長賞"
+    },
+    {
+      "stadiumCode": "08",
+      "stadiumName": "常滑",
+      "raceTitle": "第２０回日本モーターボート選手会会長賞争奪戦"
     },
     {
       "stadiumCode": "09",
@@ -38,6 +43,11 @@
       "stadiumCode": "13",
       "stadiumName": "尼崎",
       "raceTitle": "ヴィーナスシリーズ第１９戦 尼崎プリンセスカップ"
+    },
+    {
+      "stadiumCode": "15",
+      "stadiumName": "丸亀",
+      "raceTitle": "第１９回マンスリーＢＯＡＴＲＡＣＥ杯"
     },
     {
       "stadiumCode": "16",
@@ -68,6 +78,11 @@
       "stadiumCode": "21",
       "stadiumName": "芦屋",
       "raceTitle": "ＢＴＳ日向開設１６周年記念"
+    },
+    {
+      "stadiumCode": "22",
+      "stadiumName": "福岡",
+      "raceTitle": "アビスパ福岡杯"
     },
     {
       "stadiumCode": "23",
