@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
-  "updatedAt": "2026-12-13T14:52:50+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261213",
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T14:30:25+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261214",
   "status": "ok",
   "races": [
     {
@@ -40,11 +40,6 @@
       "raceTitle": "スポニチ杯争奪第６０回住之江選手権競走"
     },
     {
-      "stadiumCode": "13",
-      "stadiumName": "尼崎",
-      "raceTitle": "ヴィーナスシリーズ第１９戦 尼崎プリンセスカップ"
-    },
-    {
       "stadiumCode": "15",
       "stadiumName": "丸亀",
       "raceTitle": "第１９回マンスリーＢＯＡＴＲＡＣＥ杯"
@@ -55,19 +50,9 @@
       "raceTitle": "日本トーター杯"
     },
     {
-      "stadiumCode": "17",
-      "stadiumName": "宮島",
-      "raceTitle": "第１７回サクラオＢ＆Ｄ杯"
-    },
-    {
       "stadiumCode": "18",
       "stadiumName": "徳山",
       "raceTitle": "にっぽん未来プロジェクト競走ｉｎ徳山"
-    },
-    {
-      "stadiumCode": "19",
-      "stadiumName": "下関",
-      "raceTitle": "サンケイスポーツ杯"
     },
     {
       "stadiumCode": "20",
