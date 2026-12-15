@@ -1,14 +1,9 @@
 {
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14T14:30:25+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261214",
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15T20:54:39+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261215",
   "status": "ok",
   "races": [
-    {
-      "stadiumCode": "02",
-      "stadiumName": "戸田",
-      "raceTitle": "スカパー！・ＪＬＣ杯戸田ルーキーシリーズ第２４戦"
-    },
     {
       "stadiumCode": "03",
       "stadiumName": "江戸川",
@@ -40,6 +35,11 @@
       "raceTitle": "スポニチ杯争奪第６０回住之江選手権競走"
     },
     {
+      "stadiumCode": "14",
+      "stadiumName": "鳴門",
+      "raceTitle": "鳴門男女Ｗ優勝戦"
+    },
+    {
       "stadiumCode": "15",
       "stadiumName": "丸亀",
       "raceTitle": "第１９回マンスリーＢＯＡＴＲＡＣＥ杯"
@@ -55,16 +55,6 @@
       "raceTitle": "にっぽん未来プロジェクト競走ｉｎ徳山"
     },
     {
-      "stadiumCode": "20",
-      "stadiumName": "若松",
-      "raceTitle": "『Ｆａｔｅ／ｓｔｒａｎｇｅ Ｆａｋｅ』カップ"
-    },
-    {
-      "stadiumCode": "21",
-      "stadiumName": "芦屋",
-      "raceTitle": "ＢＴＳ日向開設１６周年記念"
-    },
-    {
       "stadiumCode": "22",
       "stadiumName": "福岡",
       "raceTitle": "アビスパ福岡杯"
@@ -73,6 +63,11 @@
       "stadiumCode": "23",
       "stadiumName": "唐津",
       "raceTitle": "さとふる杯"
+    },
+    {
+      "stadiumCode": "24",
+      "stadiumName": "大村",
+      "raceTitle": "第４１回グランプリ／グランプリシリーズ"
     }
   ]
 }
