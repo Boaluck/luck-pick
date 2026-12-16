@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
-  "updatedAt": "2026-12-16T16:19:08+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261216",
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-17T07:32:21+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261217",
   "status": "ok",
   "races": [
     {
@@ -20,6 +20,11 @@
       "raceTitle": "ＢＯＡＴＲＡＣＥ振興会会長賞"
     },
     {
+      "stadiumCode": "07",
+      "stadiumName": "蒲郡",
+      "raceTitle": "蒲郡市長杯 蒲郡巧者集結！"
+    },
+    {
       "stadiumCode": "08",
       "stadiumName": "常滑",
       "raceTitle": "第２０回日本モーターボート選手会会長賞争奪戦"
@@ -28,16 +33,6 @@
       "stadiumCode": "10",
       "stadiumName": "三国",
       "raceTitle": "ＳＯＤＡ杯"
-    },
-    {
-      "stadiumCode": "11",
-      "stadiumName": "びわこ",
-      "raceTitle": "日刊スポーツ杯ニッカン・コム杯争奪第４１回荒法師賞"
-    },
-    {
-      "stadiumCode": "12",
-      "stadiumName": "住之江",
-      "raceTitle": "スポニチ杯争奪第６０回住之江選手権競走"
     },
     {
       "stadiumCode": "13",
