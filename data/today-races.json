@@ -1,13 +1,18 @@
 {
-  "date": "2026-12-15",
-  "updatedAt": "2026-12-15T20:54:39+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261215",
+  "date": "2026-12-16",
+  "updatedAt": "2026-12-16T16:19:08+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261216",
   "status": "ok",
   "races": [
     {
       "stadiumCode": "03",
       "stadiumName": "江戸川",
       "raceTitle": "第２回江戸の祭典"
+    },
+    {
+      "stadiumCode": "05",
+      "stadiumName": "多摩川",
+      "raceTitle": "四市組合設立５９周年記念ＢＴＳ市原カップ"
     },
     {
       "stadiumCode": "06",
@@ -20,9 +25,9 @@
       "raceTitle": "第２０回日本モーターボート選手会会長賞争奪戦"
     },
     {
-      "stadiumCode": "09",
-      "stadiumName": "津",
-      "raceTitle": "中日スポーツ高虎杯争奪戦"
+      "stadiumCode": "10",
+      "stadiumName": "三国",
+      "raceTitle": "ＳＯＤＡ杯"
     },
     {
       "stadiumCode": "11",
@@ -35,6 +40,11 @@
       "raceTitle": "スポニチ杯争奪第６０回住之江選手権競走"
     },
     {
+      "stadiumCode": "13",
+      "stadiumName": "尼崎",
+      "raceTitle": "ニッカングローリー賞競走ニッカンコム杯〜まくって〜"
+    },
+    {
       "stadiumCode": "14",
       "stadiumName": "鳴門",
       "raceTitle": "鳴門男女Ｗ優勝戦"
@@ -45,9 +55,9 @@
       "raceTitle": "第１９回マンスリーＢＯＡＴＲＡＣＥ杯"
     },
     {
-      "stadiumCode": "16",
-      "stadiumName": "児島",
-      "raceTitle": "日本トーター杯"
+      "stadiumCode": "17",
+      "stadiumName": "宮島",
+      "raceTitle": "ＢＯＡＴＢｏｙカップ"
     },
     {
       "stadiumCode": "18",
@@ -58,11 +68,6 @@
       "stadiumCode": "22",
       "stadiumName": "福岡",
       "raceTitle": "アビスパ福岡杯"
-    },
-    {
-      "stadiumCode": "23",
-      "stadiumName": "唐津",
-      "raceTitle": "さとふる杯"
     },
     {
       "stadiumCode": "24",
