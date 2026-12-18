@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-18",
-  "updatedAt": "2026-12-18T04:37:24+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261218",
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T04:35:59+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261219",
   "status": "ok",
   "races": [
     {
-      "stadiumCode": "03",
-      "stadiumName": "江戸川",
-      "raceTitle": "第２回江戸の祭典"
+      "stadiumCode": "02",
+      "stadiumName": "戸田",
+      "raceTitle": "マスターズリーグ第９戦"
     },
     {
       "stadiumCode": "05",
@@ -20,9 +20,9 @@
       "raceTitle": "蒲郡市長杯 蒲郡巧者集結！"
     },
     {
-      "stadiumCode": "08",
-      "stadiumName": "常滑",
-      "raceTitle": "第２０回日本モーターボート選手会会長賞争奪戦"
+      "stadiumCode": "09",
+      "stadiumName": "津",
+      "raceTitle": "高麗人参 機能性表示食品 神秘の健康力杯"
     },
     {
       "stadiumCode": "10",
@@ -40,11 +40,6 @@
       "raceTitle": "鳴門男女Ｗ優勝戦"
     },
     {
-      "stadiumCode": "15",
-      "stadiumName": "丸亀",
-      "raceTitle": "第１９回マンスリーＢＯＡＴＲＡＣＥ杯"
-    },
-    {
       "stadiumCode": "16",
       "stadiumName": "児島",
       "raceTitle": "ＢＴＳ井原開設１３周年記念競走"
@@ -55,14 +50,14 @@
       "raceTitle": "ＢＯＡＴＢｏｙカップ"
     },
     {
+      "stadiumCode": "19",
+      "stadiumName": "下関",
+      "raceTitle": "スポニチ金杯争奪戦 準優進出バトル"
+    },
+    {
       "stadiumCode": "21",
       "stadiumName": "芦屋",
       "raceTitle": "ルーキーシリーズ第２５戦スカパー！・ＪＬＣカップ"
-    },
-    {
-      "stadiumCode": "22",
-      "stadiumName": "福岡",
-      "raceTitle": "アビスパ福岡杯"
     },
     {
       "stadiumCode": "24",
