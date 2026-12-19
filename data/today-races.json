@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
-  "updatedAt": "2026-12-19T04:35:59+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261219",
+  "date": "2026-12-20",
+  "updatedAt": "2026-12-20T04:01:32+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261220",
   "status": "ok",
   "races": [
     {
@@ -15,6 +15,11 @@
       "raceTitle": "四市組合設立５９周年記念ＢＴＳ市原カップ"
     },
     {
+      "stadiumCode": "06",
+      "stadiumName": "浜名湖",
+      "raceTitle": "本命戦日刊スポーツウインターカップニッカン・コム杯"
+    },
+    {
       "stadiumCode": "07",
       "stadiumName": "蒲郡",
       "raceTitle": "蒲郡市長杯 蒲郡巧者集結！"
@@ -25,9 +30,9 @@
       "raceTitle": "高麗人参 機能性表示食品 神秘の健康力杯"
     },
     {
-      "stadiumCode": "10",
-      "stadiumName": "三国",
-      "raceTitle": "ＳＯＤＡ杯"
+      "stadiumCode": "11",
+      "stadiumName": "びわこ",
+      "raceTitle": "第１０回オールサンケイスポーツ杯"
     },
     {
       "stadiumCode": "13",
@@ -58,6 +63,11 @@
       "stadiumCode": "21",
       "stadiumName": "芦屋",
       "raceTitle": "ルーキーシリーズ第２５戦スカパー！・ＪＬＣカップ"
+    },
+    {
+      "stadiumCode": "23",
+      "stadiumName": "唐津",
+      "raceTitle": "第２７回酒の聚楽太閤杯"
     },
     {
       "stadiumCode": "24",
