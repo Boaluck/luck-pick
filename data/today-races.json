@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-20",
-  "updatedAt": "2026-12-20T04:01:32+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261220",
+  "date": "2026-12-21",
+  "updatedAt": "2026-12-21T04:09:50+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261221",
   "status": "ok",
   "races": [
+    {
+      "stadiumCode": "01",
+      "stadiumName": "桐生",
+      "raceTitle": "第２０回ボートピアなんぶ杯 南部町長賞競走"
+    },
     {
       "stadiumCode": "02",
       "stadiumName": "戸田",
       "raceTitle": "マスターズリーグ第９戦"
-    },
-    {
-      "stadiumCode": "05",
-      "stadiumName": "多摩川",
-      "raceTitle": "四市組合設立５９周年記念ＢＴＳ市原カップ"
     },
     {
       "stadiumCode": "06",
@@ -40,24 +40,19 @@
       "raceTitle": "ニッカングローリー賞競走ニッカンコム杯〜まくって〜"
     },
     {
-      "stadiumCode": "14",
-      "stadiumName": "鳴門",
-      "raceTitle": "鳴門男女Ｗ優勝戦"
-    },
-    {
       "stadiumCode": "16",
       "stadiumName": "児島",
       "raceTitle": "ＢＴＳ井原開設１３周年記念競走"
     },
     {
-      "stadiumCode": "17",
-      "stadiumName": "宮島",
-      "raceTitle": "ＢＯＡＴＢｏｙカップ"
-    },
-    {
       "stadiumCode": "19",
       "stadiumName": "下関",
       "raceTitle": "スポニチ金杯争奪戦 準優進出バトル"
+    },
+    {
+      "stadiumCode": "20",
+      "stadiumName": "若松",
+      "raceTitle": "ＭＮＢＲ若松６ｔｈ「わかまちゅーぶ」カップ"
     },
     {
       "stadiumCode": "21",
@@ -68,11 +63,6 @@
       "stadiumCode": "23",
       "stadiumName": "唐津",
       "raceTitle": "第２７回酒の聚楽太閤杯"
-    },
-    {
-      "stadiumCode": "24",
-      "stadiumName": "大村",
-      "raceTitle": "第４１回グランプリ／グランプリシリーズ"
     }
   ]
 }
