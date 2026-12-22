@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
-  "updatedAt": "2026-12-22T07:26:48+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261222",
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T05:44:43+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261223",
   "status": "ok",
   "races": [
     {
@@ -20,11 +20,6 @@
       "raceTitle": "本命戦日刊スポーツウインターカップニッカン・コム杯"
     },
     {
-      "stadiumCode": "07",
-      "stadiumName": "蒲郡",
-      "raceTitle": "蒲郡市長杯 蒲郡巧者集結！"
-    },
-    {
       "stadiumCode": "08",
       "stadiumName": "常滑",
       "raceTitle": "中日ドラゴンズ杯"
@@ -40,9 +35,24 @@
       "raceTitle": "第１０回オールサンケイスポーツ杯"
     },
     {
+      "stadiumCode": "13",
+      "stadiumName": "尼崎",
+      "raceTitle": "日本ＭＢ選手会代表杯争奪歳忘れ今年もありがとう競走"
+    },
+    {
+      "stadiumCode": "15",
+      "stadiumName": "丸亀",
+      "raceTitle": "香川県中部ボートレース事業組合５８周年記念"
+    },
+    {
       "stadiumCode": "16",
       "stadiumName": "児島",
       "raceTitle": "ＢＴＳ井原開設１３周年記念競走"
+    },
+    {
+      "stadiumCode": "18",
+      "stadiumName": "徳山",
+      "raceTitle": "ＢＴＳ田布施１０周年記念スポーツニッポン杯争奪戦"
     },
     {
       "stadiumCode": "19",
