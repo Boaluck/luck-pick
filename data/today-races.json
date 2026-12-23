@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-23T05:44:43+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261223",
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-24T05:29:51+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261224",
   "status": "ok",
   "races": [
     {
@@ -30,6 +30,11 @@
       "raceTitle": "高麗人参 機能性表示食品 神秘の健康力杯"
     },
     {
+      "stadiumCode": "10",
+      "stadiumName": "三国",
+      "raceTitle": "マンスリーＢＯＡＴＲＡＣＥ杯"
+    },
+    {
       "stadiumCode": "11",
       "stadiumName": "びわこ",
       "raceTitle": "第１０回オールサンケイスポーツ杯"
@@ -43,11 +48,6 @@
       "stadiumCode": "15",
       "stadiumName": "丸亀",
       "raceTitle": "香川県中部ボートレース事業組合５８周年記念"
-    },
-    {
-      "stadiumCode": "16",
-      "stadiumName": "児島",
-      "raceTitle": "ＢＴＳ井原開設１３周年記念競走"
     },
     {
       "stadiumCode": "18",
@@ -65,14 +65,14 @@
       "raceTitle": "ＭＮＢＲ若松６ｔｈ「わかまちゅーぶ」カップ"
     },
     {
-      "stadiumCode": "21",
-      "stadiumName": "芦屋",
-      "raceTitle": "ルーキーシリーズ第２５戦スカパー！・ＪＬＣカップ"
-    },
-    {
       "stadiumCode": "23",
       "stadiumName": "唐津",
       "raceTitle": "第２７回酒の聚楽太閤杯"
+    },
+    {
+      "stadiumCode": "24",
+      "stadiumName": "大村",
+      "raceTitle": "年末感謝競走"
     }
   ]
 }
