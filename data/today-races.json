@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-24",
-  "updatedAt": "2026-12-24T05:29:51+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261224",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T05:30:38+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261225",
   "status": "ok",
   "races": [
     {
-      "stadiumCode": "01",
-      "stadiumName": "桐生",
-      "raceTitle": "第２０回ボートピアなんぶ杯 南部町長賞競走"
-    },
-    {
-      "stadiumCode": "02",
-      "stadiumName": "戸田",
-      "raceTitle": "マスターズリーグ第９戦"
+      "stadiumCode": "03",
+      "stadiumName": "江戸川",
+      "raceTitle": "第４９回京葉賞 トータリゼータエンジニアリング杯"
     },
     {
       "stadiumCode": "06",
       "stadiumName": "浜名湖",
       "raceTitle": "本命戦日刊スポーツウインターカップニッカン・コム杯"
+    },
+    {
+      "stadiumCode": "07",
+      "stadiumName": "蒲郡",
+      "raceTitle": "ＢＯＡＴＲＡＣＥ振興会会長賞"
     },
     {
       "stadiumCode": "08",
@@ -50,6 +50,11 @@
       "raceTitle": "香川県中部ボートレース事業組合５８周年記念"
     },
     {
+      "stadiumCode": "17",
+      "stadiumName": "宮島",
+      "raceTitle": "第２０回ヤクルトカップ"
+    },
+    {
       "stadiumCode": "18",
       "stadiumName": "徳山",
       "raceTitle": "ＢＴＳ田布施１０周年記念スポーツニッポン杯争奪戦"
@@ -60,9 +65,9 @@
       "raceTitle": "スポニチ金杯争奪戦 準優進出バトル"
     },
     {
-      "stadiumCode": "20",
-      "stadiumName": "若松",
-      "raceTitle": "ＭＮＢＲ若松６ｔｈ「わかまちゅーぶ」カップ"
+      "stadiumCode": "22",
+      "stadiumName": "福岡",
+      "raceTitle": "歳末特選・福岡ソフトバンクホークス杯"
     },
     {
       "stadiumCode": "23",
