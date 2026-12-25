@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
-  "updatedAt": "2026-12-25T05:30:38+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261225",
+  "date": "2026-12-26",
+  "updatedAt": "2026-12-26T05:27:53+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261226",
   "status": "ok",
   "races": [
     {
@@ -10,9 +10,14 @@
       "raceTitle": "第４９回京葉賞 トータリゼータエンジニアリング杯"
     },
     {
-      "stadiumCode": "06",
-      "stadiumName": "浜名湖",
-      "raceTitle": "本命戦日刊スポーツウインターカップニッカン・コム杯"
+      "stadiumCode": "04",
+      "stadiumName": "平和島",
+      "raceTitle": "ＢＴＳ横浜開設１９周年記念"
+    },
+    {
+      "stadiumCode": "05",
+      "stadiumName": "多摩川",
+      "raceTitle": "第４１回多摩川カップ"
     },
     {
       "stadiumCode": "07",
@@ -25,19 +30,14 @@
       "raceTitle": "中日ドラゴンズ杯"
     },
     {
-      "stadiumCode": "09",
-      "stadiumName": "津",
-      "raceTitle": "高麗人参 機能性表示食品 神秘の健康力杯"
-    },
-    {
       "stadiumCode": "10",
       "stadiumName": "三国",
       "raceTitle": "マンスリーＢＯＡＴＲＡＣＥ杯"
     },
     {
-      "stadiumCode": "11",
-      "stadiumName": "びわこ",
-      "raceTitle": "第１０回オールサンケイスポーツ杯"
+      "stadiumCode": "12",
+      "stadiumName": "住之江",
+      "raceTitle": "第１５回クイーンズクライマックス／Ｇ３ＱＣシリーズ"
     },
     {
       "stadiumCode": "13",
@@ -60,19 +60,9 @@
       "raceTitle": "ＢＴＳ田布施１０周年記念スポーツニッポン杯争奪戦"
     },
     {
-      "stadiumCode": "19",
-      "stadiumName": "下関",
-      "raceTitle": "スポニチ金杯争奪戦 準優進出バトル"
-    },
-    {
       "stadiumCode": "22",
       "stadiumName": "福岡",
       "raceTitle": "歳末特選・福岡ソフトバンクホークス杯"
-    },
-    {
-      "stadiumCode": "23",
-      "stadiumName": "唐津",
-      "raceTitle": "第２７回酒の聚楽太閤杯"
     },
     {
       "stadiumCode": "24",
