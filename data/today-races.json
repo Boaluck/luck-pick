@@ -1,9 +1,19 @@
 {
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T05:27:53+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261226",
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T04:19:25+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261227",
   "status": "ok",
   "races": [
+    {
+      "stadiumCode": "01",
+      "stadiumName": "桐生",
+      "raceTitle": "第５回ドラキリュウナイトカップ"
+    },
+    {
+      "stadiumCode": "02",
+      "stadiumName": "戸田",
+      "raceTitle": "第４５回ゴールドカップ・デイリースポーツ杯"
+    },
     {
       "stadiumCode": "03",
       "stadiumName": "江戸川",
@@ -58,6 +68,11 @@
       "stadiumCode": "18",
       "stadiumName": "徳山",
       "raceTitle": "ＢＴＳ田布施１０周年記念スポーツニッポン杯争奪戦"
+    },
+    {
+      "stadiumCode": "20",
+      "stadiumName": "若松",
+      "raceTitle": "スポーツ報知杯年またぎ特選競走"
     },
     {
       "stadiumCode": "22",
