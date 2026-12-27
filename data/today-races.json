@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
-  "updatedAt": "2026-12-27T04:19:25+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261227",
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T04:30:59+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261228",
   "status": "ok",
   "races": [
     {
@@ -35,11 +35,6 @@
       "raceTitle": "ＢＯＡＴＲＡＣＥ振興会会長賞"
     },
     {
-      "stadiumCode": "08",
-      "stadiumName": "常滑",
-      "raceTitle": "中日ドラゴンズ杯"
-    },
-    {
       "stadiumCode": "10",
       "stadiumName": "三国",
       "raceTitle": "マンスリーＢＯＡＴＲＡＣＥ杯"
@@ -50,14 +45,14 @@
       "raceTitle": "第１５回クイーンズクライマックス／Ｇ３ＱＣシリーズ"
     },
     {
-      "stadiumCode": "13",
-      "stadiumName": "尼崎",
-      "raceTitle": "日本ＭＢ選手会代表杯争奪歳忘れ今年もありがとう競走"
+      "stadiumCode": "14",
+      "stadiumName": "鳴門",
+      "raceTitle": "第５０回松竹杯競走"
     },
     {
-      "stadiumCode": "15",
-      "stadiumName": "丸亀",
-      "raceTitle": "香川県中部ボートレース事業組合５８周年記念"
+      "stadiumCode": "16",
+      "stadiumName": "児島",
+      "raceTitle": "第５３回岡山県モーターボート選手権大会"
     },
     {
       "stadiumCode": "17",
