@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-28T04:30:59+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261228",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T09:07:55+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261229",
   "status": "ok",
   "races": [
     {
@@ -30,9 +30,19 @@
       "raceTitle": "第４１回多摩川カップ"
     },
     {
+      "stadiumCode": "06",
+      "stadiumName": "浜名湖",
+      "raceTitle": "静岡新聞社・静岡放送Ｎｅｗ Ｙｅａｒ’ｓ Ｃｕｐ"
+    },
+    {
       "stadiumCode": "07",
       "stadiumName": "蒲郡",
       "raceTitle": "ＢＯＡＴＲＡＣＥ振興会会長賞"
+    },
+    {
+      "stadiumCode": "09",
+      "stadiumName": "津",
+      "raceTitle": "伊勢新聞社新春レース"
     },
     {
       "stadiumCode": "10",
@@ -55,14 +65,9 @@
       "raceTitle": "第５３回岡山県モーターボート選手権大会"
     },
     {
-      "stadiumCode": "17",
-      "stadiumName": "宮島",
-      "raceTitle": "第２０回ヤクルトカップ"
-    },
-    {
-      "stadiumCode": "18",
-      "stadiumName": "徳山",
-      "raceTitle": "ＢＴＳ田布施１０周年記念スポーツニッポン杯争奪戦"
+      "stadiumCode": "19",
+      "stadiumName": "下関",
+      "raceTitle": "下関市議会議長杯争奪クリスタルカップお正月特選"
     },
     {
       "stadiumCode": "20",
@@ -70,9 +75,19 @@
       "raceTitle": "スポーツ報知杯年またぎ特選競走"
     },
     {
+      "stadiumCode": "21",
+      "stadiumName": "芦屋",
+      "raceTitle": "日刊スポーツ杯争奪福岡県内選手権大会"
+    },
+    {
       "stadiumCode": "22",
       "stadiumName": "福岡",
       "raceTitle": "歳末特選・福岡ソフトバンクホークス杯"
+    },
+    {
+      "stadiumCode": "23",
+      "stadiumName": "唐津",
+      "raceTitle": "第６７回佐賀県選手権 唐津ぴ〜ぷる杯"
     },
     {
       "stadiumCode": "24",
