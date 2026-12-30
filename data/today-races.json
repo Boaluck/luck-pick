@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
-  "updatedAt": "2026-12-30T06:46:33+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261230",
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T08:42:22+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261231",
   "status": "ok",
   "races": [
     {
@@ -13,11 +13,6 @@
       "stadiumCode": "02",
       "stadiumName": "戸田",
       "raceTitle": "第４５回ゴールドカップ・デイリースポーツ杯"
-    },
-    {
-      "stadiumCode": "03",
-      "stadiumName": "江戸川",
-      "raceTitle": "第４９回京葉賞 トータリゼータエンジニアリング杯"
     },
     {
       "stadiumCode": "04",
@@ -33,6 +28,11 @@
       "stadiumCode": "06",
       "stadiumName": "浜名湖",
       "raceTitle": "静岡新聞社・静岡放送Ｎｅｗ Ｙｅａｒ’ｓ Ｃｕｐ"
+    },
+    {
+      "stadiumCode": "08",
+      "stadiumName": "常滑",
+      "raceTitle": "常滑市長杯争奪２０２７新春特別競走"
     },
     {
       "stadiumCode": "09",
@@ -60,6 +60,16 @@
       "raceTitle": "第５３回岡山県モーターボート選手権大会"
     },
     {
+      "stadiumCode": "17",
+      "stadiumName": "宮島",
+      "raceTitle": "第５３回日刊スポーツ栄光楯新春広島ダービー"
+    },
+    {
+      "stadiumCode": "18",
+      "stadiumName": "徳山",
+      "raceTitle": "九州スポーツ杯争奪西京波者決定戦"
+    },
+    {
       "stadiumCode": "19",
       "stadiumName": "下関",
       "raceTitle": "下関市議会議長杯争奪クリスタルカップお正月特選"
@@ -75,14 +85,14 @@
       "raceTitle": "日刊スポーツ杯争奪福岡県内選手権大会"
     },
     {
-      "stadiumCode": "22",
-      "stadiumName": "福岡",
-      "raceTitle": "歳末特選・福岡ソフトバンクホークス杯"
-    },
-    {
       "stadiumCode": "23",
       "stadiumName": "唐津",
       "raceTitle": "第６７回佐賀県選手権 唐津ぴ〜ぷる杯"
+    },
+    {
+      "stadiumCode": "24",
+      "stadiumName": "大村",
+      "raceTitle": "ＭＮボートレースｉｎ大村 １１ 新春特選レース"
     }
   ]
 }
