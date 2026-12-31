@@ -1,33 +1,18 @@
 {
-  "date": "2026-12-31",
-  "updatedAt": "2026-12-31T08:42:22+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20261231",
+  "date": "2027-01-01",
+  "updatedAt": "2027-01-01T06:15:50+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20270101",
   "status": "ok",
   "races": [
-    {
-      "stadiumCode": "01",
-      "stadiumName": "桐生",
-      "raceTitle": "第５回ドラキリュウナイトカップ"
-    },
-    {
-      "stadiumCode": "02",
-      "stadiumName": "戸田",
-      "raceTitle": "第４５回ゴールドカップ・デイリースポーツ杯"
-    },
-    {
-      "stadiumCode": "04",
-      "stadiumName": "平和島",
-      "raceTitle": "ＢＴＳ横浜開設１９周年記念"
-    },
-    {
-      "stadiumCode": "05",
-      "stadiumName": "多摩川",
-      "raceTitle": "第４１回多摩川カップ"
-    },
     {
       "stadiumCode": "06",
       "stadiumName": "浜名湖",
       "raceTitle": "静岡新聞社・静岡放送Ｎｅｗ Ｙｅａｒ’ｓ Ｃｕｐ"
+    },
+    {
+      "stadiumCode": "07",
+      "stadiumName": "蒲郡",
+      "raceTitle": "中日スポーツ杯争奪 新春特別覇者決定戦"
     },
     {
       "stadiumCode": "08",
@@ -40,9 +25,9 @@
       "raceTitle": "伊勢新聞社新春レース"
     },
     {
-      "stadiumCode": "12",
-      "stadiumName": "住之江",
-      "raceTitle": "第１５回クイーンズクライマックス／Ｇ３ＱＣシリーズ"
+      "stadiumCode": "10",
+      "stadiumName": "三国",
+      "raceTitle": "第５２回初夢賞"
     },
     {
       "stadiumCode": "14",
