@@ -1,9 +1,19 @@
 {
-  "date": "2027-01-01",
-  "updatedAt": "2027-01-01T06:15:50+09:00",
-  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20270101",
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02T06:38:30+09:00",
+  "source": "https://www.boatrace.jp/owpc/pc/race/index?hd=20270102",
   "status": "ok",
   "races": [
+    {
+      "stadiumCode": "01",
+      "stadiumName": "桐生",
+      "raceTitle": "第６０回スポーツニッポン杯 第５５回群馬ダービー"
+    },
+    {
+      "stadiumCode": "03",
+      "stadiumName": "江戸川",
+      "raceTitle": "第４５回新春金盃だるま家カップスタ展１０時１０分！"
+    },
     {
       "stadiumCode": "06",
       "stadiumName": "浜名湖",
@@ -28,6 +38,11 @@
       "stadiumCode": "10",
       "stadiumName": "三国",
       "raceTitle": "第５２回初夢賞"
+    },
+    {
+      "stadiumCode": "12",
+      "stadiumName": "住之江",
+      "raceTitle": "第６５回全大阪王将戦"
     },
     {
       "stadiumCode": "14",
@@ -58,11 +73,6 @@
       "stadiumCode": "19",
       "stadiumName": "下関",
       "raceTitle": "下関市議会議長杯争奪クリスタルカップお正月特選"
-    },
-    {
-      "stadiumCode": "20",
-      "stadiumName": "若松",
-      "raceTitle": "スポーツ報知杯年またぎ特選競走"
     },
     {
       "stadiumCode": "21",
